@@ -97,7 +97,7 @@ a:focus-visible {
 }
 
 .intro {
-  padding: clamp(3rem, 9vw, 7rem) 0;
+  padding: clamp(2rem, 5vw, 4rem) 0;
   background: #ff6900;
 }
 
@@ -106,16 +106,16 @@ a:focus-visible {
 }
 
 .intro h1 {
-  max-width: 16ch;
+  max-width: 24ch;
   margin: 0.25rem 0 1rem;
-  font-size: clamp(2.25rem, 7vw, 4.5rem);
+  font-size: clamp(2rem, 5vw, 3.5rem);
   line-height: 1.08;
 }
 
 .intro-content > p:not(.eyebrow) {
   max-width: 42rem;
-  margin: 0 0 1.75rem;
-  font-size: 1.125rem;
+  margin: 0 0 1rem;
+  font-size: 1rem;
 }
 
 .eyebrow {
@@ -146,6 +146,18 @@ a:focus-visible {
 
 .page-content {
   padding-block: 1rem 4rem;
+}
+
+.quick-info {
+  padding-top: 1.5rem;
+}
+
+.quick-info .cards {
+  margin-top: 1rem;
+}
+
+.quick-info .card {
+  padding: clamp(1rem, 2vw, 1.5rem);
 }
 
 .section {
@@ -219,6 +231,12 @@ a:focus-visible {
   margin-top: 0.5rem;
 }
 
+.price-highlight {
+  margin-block: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
 .text-link {
   display: inline-block;
   min-height: 2.75rem;
@@ -280,8 +298,12 @@ a:focus-visible {
     padding-block: 2.5rem;
   }
 
+  .quick-info {
+    padding-top: 1rem;
+  }
+
   .intro {
-    padding-block: 3.25rem;
+    padding-block: 2rem;
   }
 }
 
