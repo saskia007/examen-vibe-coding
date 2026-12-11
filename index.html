@@ -27,10 +27,18 @@
   <main id="contenu">
     <section class="intro">
       <div class="container intro-content">
-        <p class="eyebrow">Atelier vélo participatif et solidaire · Nantes</p>
-        <h1>Votre vélo, vous pouvez apprendre à le réparer.</h1>
-        <p>À La Rustine, on vous aide à réparer votre vélo vous-même, avec des outils, des pièces et des bénévoles.</p>
-        <a class="button" href="#horaires-tarifs">Horaires et tarifs</a>
+        <div class="intro-copy">
+          <p class="eyebrow">Atelier vélo participatif et solidaire · Nantes</p>
+          <h1>Votre vélo, vous pouvez apprendre à le réparer.</h1>
+          <p>À La Rustine, on vous aide à le réparer vous-même. Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire.</p>
+          <a class="button" href="#horaires-tarifs">Horaires et tarifs</a>
+        </div>
+        <aside class="intro-note" aria-label="La Rustine en quelques mots">
+          <p class="intro-note-title">La Rustine</p>
+          <p>Créée en 2014</p>
+          <p>Association loi 1901</p>
+          <p>Une trentaine de bénévoles et deux salariés</p>
+        </aside>
       </div>
     </section>
 
@@ -66,38 +74,40 @@
       </section>
 
       <section class="section section-border" id="atelier" aria-labelledby="atelier-title">
-        <div class="section-heading">
-          <p class="eyebrow">Qui sommes-nous</p>
-          <h2 id="atelier-title">Découvrez l'atelier</h2>
-          <p>La Rustine est un atelier vélo participatif et solidaire, créé en 2014 par une bande d'amis cyclistes. C'est une association loi 1901, animée par une trentaine de bénévoles et deux salariés.</p>
-          <p>Notre objectif : que chacun puisse rouler à vélo, quel que soit son budget, et apprenne à entretenir sa monture.</p>
+        <div class="about-card">
+          <div class="section-heading">
+            <p class="eyebrow">Qui sommes-nous</p>
+            <h2 id="atelier-title">Découvrez l'atelier</h2>
+            <p>La Rustine est un atelier vélo participatif et solidaire, créé en 2014 par une bande d'amis cyclistes. C'est une association loi 1901, animée par une trentaine de bénévoles et deux salariés.</p>
+            <p>Notre objectif : que chacun puisse rouler à vélo, quel que soit son budget, et apprenne à entretenir sa monture.</p>
+          </div>
         </div>
       </section>
 
-      <section class="section section-border" id="velos" aria-labelledby="velos-title">
+      <section class="section section-border activities" aria-labelledby="activities-title">
         <div class="section-heading">
-          <p class="eyebrow">Vélos d'occasion</p>
-          <h2 id="velos-title">Vélos d'occasion</h2>
-          <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
+          <p class="eyebrow">Pour vous accompagner</p>
+          <h2 id="activities-title">Nos activités</h2>
         </div>
-      </section>
-
-      <section class="section section-border" id="remise-en-selle" aria-labelledby="remise-title">
-        <div class="section-heading">
-          <p class="eyebrow">Remise en selle</p>
-          <h2 id="remise-title">Remise en selle</h2>
-          <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville.</p>
-          <p>Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone.</p>
-          <a class="text-link" href="infos-pratiques.html">Infos pratiques et contact</a>
-        </div>
-      </section>
-
-      <section class="section section-border" id="benevolat" aria-labelledby="benevolat-title">
-        <div class="section-heading">
-          <p class="eyebrow">Devenir bénévole</p>
-          <h2 id="benevolat-title">Devenir bénévole</h2>
-          <p>Pas besoin d'être expert en mécanique : nous vous formons. Il suffit d'aimer le vélo et le contact. Les bénévoles accueillent les adhérents, montrent les gestes, trient les pièces et préparent les vélos d'occasion.</p>
-          <p>Une réunion d'accueil des nouveaux bénévoles a lieu le premier jeudi du mois, à 19 h, à l'atelier.</p>
+        <div class="activity-grid">
+          <article class="activity-card" id="velos" aria-labelledby="velos-title">
+            <p class="eyebrow">Vélos d'occasion</p>
+            <h3 id="velos-title">Des vélos vérifiés</h3>
+            <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
+          </article>
+          <article class="activity-card" id="remise-en-selle" aria-labelledby="remise-title">
+            <p class="eyebrow">Remise en selle</p>
+            <h3 id="remise-title">Reprendre confiance à vélo</h3>
+            <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville.</p>
+            <p>Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone.</p>
+            <a class="text-link" href="infos-pratiques.html">Infos pratiques et contact</a>
+          </article>
+          <article class="activity-card" id="benevolat" aria-labelledby="benevolat-title">
+            <p class="eyebrow">Devenir bénévole</p>
+            <h3 id="benevolat-title">Apprendre et transmettre</h3>
+            <p>Pas besoin d'être expert en mécanique : nous vous formons. Il suffit d'aimer le vélo et le contact. Les bénévoles accueillent les adhérents, montrent les gestes, trient les pièces et préparent les vélos d'occasion.</p>
+            <p>Une réunion d'accueil des nouveaux bénévoles a lieu le premier jeudi du mois, à 19 h, à l'atelier.</p>
+          </article>
         </div>
       </section>
     </div>
